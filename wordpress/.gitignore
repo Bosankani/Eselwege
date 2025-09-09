@@ -1,0 +1,19 @@
+# WordPress Core (falls du nur Theme/Plugin versionieren willst)
+wp-admin/
+wp-includes/
+
+# Uploads und Cache
+wp-content/uploads/
+wp-content/cache/
+wp-content/backups/
+
+# WP-Konfig
+wp-config.php
+
+# Lokale Serverdateien
+*.log
+*.sql
+*.zip
+*.tar.gz
+.DS_Store
+Thumbs.db
